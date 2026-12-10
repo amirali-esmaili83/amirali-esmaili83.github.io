@@ -68,3 +68,23 @@ body:has(.intro-actions) > [role="main"] { margin-top: 1.5rem !important; }
 @media (max-width: 700px) {
   .portfolio-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+@media screen {
+  body.fixed-top-nav { padding-top: 0; }
+
+  .fixed-top-nav > header {
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+    flex-shrink: 0;
+    background-color: var(--global-bg-color);
+  }
+
+  .fixed-top-nav > header #navbar.fixed-top {
+    position: relative;
+    max-height: 100dvh;
+    overflow-y: auto;
+  }
+
+  html { scroll-padding-top: 4.5rem; }
+}
