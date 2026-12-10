@@ -5,7 +5,7 @@ repository: amirali-esmaili83.github.io
 version: 2
 
 # Personal info
-name: AmirAli Esmaili
+name: Amirali Esmaili
 title: Backend Developer
 email: amiraliesmaeli741@gmail.com
 website: https://amirali-esmaili83.github.io/
@@ -22,7 +22,7 @@ github_username: amirali-esmaili83
 # facebook_username: jekyll
 # flickr_username: jekyll
 # instagram_username: jekyll
-linkedin_username: amirali-esmaili-6851512b9
+linkedin_username: amiraliesmaili
 # xing_username: jekyll
 # pinterest_username: jekyll
 # youtube_username: jekyll
@@ -48,12 +48,8 @@ linkedin_username: amirali-esmaili-6851512b9
 # about_title: About Me (Use this to override about section title)
 about_profile_image: images/profile.jpg
 
-about_content: | 
-  Computer Engineering student at the University of Science and Culture with a focus on backend development using Python and Django.
-
-  Experienced in building web applications and REST APIs, with a strong interest in software engineering and backend systems.
-
-  Currently expanding my knowledge in Artificial Intelligence and Data Science alongside backend development.
+about_content: |
+  Computer Engineering student and backend developer focused on Python and Django. Experienced in building REST APIs with Django REST Framework, JWT authentication, PostgreSQL, Redis and Celery, and in containerizing applications with Docker. Seeking a backend internship to grow in a professional engineering team.
 
 content:
   - title: Education
@@ -61,66 +57,92 @@ content:
     content:
       - layout: top-middle
         title: University of Science and Culture
-        sub_title: B.Sc in Computer Engineering
-        caption: 2023 - Present
+        sub_title: B.Sc. in Computer Engineering
+        caption: 2023 – Present · Tehran, Iran
+        gpa: "16.17/20"
+      - layout: top-middle
+        title: Salam High School
+        sub_title: High School Diploma in Mathematics and Physics
+        caption: Graduated 2023 · Tehran, Iran
+        gpa: "19.75/20"
 
-  # description: |  this will include new lines to allow paragraphs
-  # - title: Experience
-
-    # layout: list
-    # content:
-    #   - layout: right
-    #     title: Company name
-    #     sub_title: Job title
-    #     caption: Date Range (eg. November 2016 - present)
-    #     link: Link to company (optional)
-    #     quote: >
-    #       Short description of the company (optional)
-        # description: |  this will include new lines to allow paragraphs
-          # Description of role
-        
-  - title: Projects # Title for the section
-    layout: list # Type of content section (list/text)
+  - title: Projects
+    layout: list
     content:
       - layout: top-middle
-        title: ToDo App (Django REST)
-        link: https://github.com/Amirali-Esmaeli/ToDo-App
-        link_text: Project Repository
-        description: | # this will include new lines to allow paragraphs
-          Developed a Django-based task management system with separate applications for user authentication and task handling.
+        title: Task Manager API
+        sub_title: Django REST Framework, PostgreSQL, Redis, Celery, Docker
+        link: https://github.com/amirali-esmaili83/task-manager-api
+        link_text: GitHub repository
+        description: |
+          Built a task management API with email-based accounts, JWT authentication, and password reset by email. Each user can only access their own tasks.
 
-          Implemented a custom user model with email-based authentication and secure JWT/Token-based authentication system for login, registration, password management, and account verification.
+          Scheduled cleanup of completed tasks with Celery Beat and Redis. Ran the stack behind Nginx with Docker Compose and tested the API with pytest and DRF’s APIClient.
+      - layout: top-middle
+        title: Personal Development Planner
+        sub_title: Django, MySQL
+        link: https://github.com/amirali-esmaili83/Planner
+        link_text: GitHub repository
+        description: |
+          Built a planner for goals, tasks, and daily, weekly, or monthly habits. A shared calendar shows tasks alongside habits, and a status history records progress.
 
-          Designed a multi-user task management system with full CRUD functionality and strict data isolation using Django REST Framework.
+          Added a habit management REST API, account recovery, and daily quotes from the Advice Slip API. Tested the models, views, and APIs and deployed the app with MySQL on PythonAnywhere.
 
-          Integrated Celery for scheduled background task execution, Redis for caching and message brokering, and Docker for containerized deployment with PostgreSQL and Nginx.
+          [Open the planner](http://amiraliesmailii.pythonanywhere.com/)
+      - layout: top-middle
+        title: Online Bookstore
+        sub_title: Django, MySQL, JavaScript
+        link: https://github.com/amirali-esmaili83/bookstore/tree/main/shop
+        link_text: GitHub repository
+        description: |
+          Built a searchable book catalog with sample files, stock tracking, and filters for author, category, price, and availability. Customers can add books to a session-based cart, place orders, and review their order history.
 
-  - title: Technologies
+          Created a responsive storefront with Bootstrap 5, tested the Django models and views, and deployed the store with MySQL on PythonAnywhere.
+
+          [Visit the bookstore](http://amiraliesmaili.pythonanywhere.com/)
+
+  - title: Technical Skills
     layout: list
     content:
-      - layout: left
-        border: weak
-        title: Languages
-        description: |
-            Python, Javascript, SQL
-      - layout: left
-        title: Frameworks & Tools
-        description: |
-            Django, Django REST Framework, Docker, Git, Linux
+      - title: Programming
+        description: Python, SQL, JavaScript, C++, C
+      - title: Backend
+        description: Django, Django REST Framework, Celery, JWT authentication, REST API design
+      - title: Databases
+        description: PostgreSQL, Redis, MySQL
+      - title: DevOps & Tools
+        description: Docker, Nginx, Gunicorn, Git, GitHub, Linux
+      - title: Testing & Documentation
+        description: pytest, Django TestCase, Swagger/OpenAPI
 
   - title: Certificates
-    layout: list
+    layout: certificates
     content:
-        - layout: left
-          border: weak
-          title: Advanced Django
-          sub_title: Maktabkhooneh
-          link: https://maktabkhooneh.org/certificates/mk-s1wt9n/
-        - layout: left
-          title: Front-End
-          sub_title: Quera
-          link: https://quera.org/certificate/3xyYyRvT
-  
+      - title: Advanced Django
+        sub_title: Maktabkhooneh
+        link: https://maktabkhooneh.org/certificates/mk-s1wt9n/
+        link_text: View credential
+      - title: Professional Project-Oriented Course in Backend Development with Django
+        sub_title: Quera
+        link: https://quera.org/certificate/V2bpmRY1/
+        link_text: View credential
+      - title: Task-Oriented Course in Docker
+        sub_title: Quera
+        link: https://quera.org/certificate/GA5G7OdS/
+        link_text: View credential
+      - title: Task-Oriented Course in Linux
+        sub_title: Quera
+        link: https://quera.org/certificate/Vc0P9GEK/
+        link_text: View credential
+      - title: Task-Oriented Course in Fundamentals of Python Programming
+        sub_title: Quera
+        link: https://quera.org/certificate/kJGxXSOO/
+        link_text: View credential
+      - title: Front-End
+        sub_title: Quera
+        link: https://quera.org/certificate/3xyYyRvT
+        link_text: View credential
+
   - title: Language Skills
     layout: list
     content:

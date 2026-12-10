@@ -1,0 +1,9 @@
+<div class="certificate-grid">
+  {% for item in include.content %}
+    <article>
+      <h4 id="{{ item.title | slugify }}">{{ item.title | escape }}</h4>
+      <p>{{ item.sub_title | escape }}</p>
+      {% include a.html href=item.link %}{{ item.link_text | escape }}</a>
+    </article>
+  {% endfor %}
+</div>

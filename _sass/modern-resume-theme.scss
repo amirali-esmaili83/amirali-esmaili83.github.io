@@ -192,3 +192,22 @@ p.quote {
     margin-top: 1rem;
   }
 }
+
+.certificate-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3rem;
+  text-align: center;
+
+  p {
+    text-align: inherit;
+  }
+
+  @media screen and (max-width: 767px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @media screen and (max-width: 480px) {
+    grid-template-columns: 1fr;
+  }
+}
