@@ -1,0 +1,17 @@
+<div class="portfolio-grid">
+{% for project in site.data.portfolio %}
+  {% if include.selected and project.selected != true %}{% continue %}{% endif %}
+  <article class="portfolio-card">
+    <small>{{ project.category }}</small>
+    <h3>{{ project.title }}</h3>
+    <p>{{ project.summary }}</p>
+    {% unless include.selected %}<p>{{ project.detail }}</p>{% endunless %}
+    <ul class="stack" aria-label="Technologies">
+      {% for tech in project.stack %}<li>{{ tech }}</li>{% endfor %}
+    </ul>
+    <div class="project-links"><a href="{{ project.source }}">Source Code</a>
+      {% if project.demo %}<a href="{{ project.demo }}">Live Demo</a>{% endif %}
+    </div>
+  </article>
+{% endfor %}
+</div>

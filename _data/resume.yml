@@ -1,0 +1,90 @@
+Education:
+- layout: top-middle
+  title: University of Science and Culture
+  sub_title: B.Sc. in Computer Engineering
+  caption: 2023 – Present · Tehran, Iran
+  gpa: 16.17/20
+Technical Skills:
+- title: Programming
+  technologies:
+  - Python
+  - SQL
+  - JavaScript
+  - C++
+  - C
+- title: Backend
+  technologies:
+  - Django
+  - Django REST Framework
+  - Celery
+  - JWT authentication
+  - REST API design
+- title: Databases
+  technologies:
+  - PostgreSQL
+  - Redis
+  - MySQL
+- title: DevOps & Tools
+  technologies:
+  - Docker
+  - Nginx
+  - Gunicorn
+  - Git
+  - GitHub
+  - Linux
+- title: Testing & Documentation
+  technologies:
+  - pytest
+  - Django TestCase
+  - Swagger/OpenAPI
+Language Skills:
+- layout: left
+  border: weak
+  title: English
+  description: Limited working proficiency
+- layout: left
+  title: Persian
+  description: Native
+Certifications:
+- title: 'Supervised Machine Learning: Regression and Classification'
+  sub_title: DeepLearning.AI and Stanford Online
+  link: https://www.coursera.org/account/accomplishments/verify/J18D6Q3GKNB7
+  logos:
+  - deeplearning.png
+  - stanford.png
+- title: Advanced Django
+  sub_title: Maktabkhooneh
+  link: https://maktabkhooneh.org/certificates/mk-s1wt9n/
+  link_text: View credential
+  logos:
+  - maktabkhooneh.jpg
+- title: Professional Project-Oriented Course in Backend Development with Django
+  sub_title: Quera
+  link: https://quera.org/certificate/V2bpmRY1/
+  link_text: View credential
+  logos:
+  - quera.png
+- title: Task-Oriented Course in Docker
+  sub_title: Quera
+  link: https://quera.org/certificate/GA5G7OdS/
+  link_text: View credential
+  logos:
+  - quera.png
+- title: Task-Oriented Course in Linux
+  sub_title: Quera
+  link: https://quera.org/certificate/Vc0P9GEK/
+  link_text: View credential
+  logos:
+  - quera.png
+- title: Task-Oriented Course in Fundamentals of Python Programming
+  sub_title: Quera
+  link: https://quera.org/certificate/kJGxXSOO/
+  link_text: View credential
+  logos:
+  - quera.png
+- title: Front-End
+  sub_title: Quera
+  link: https://quera.org/certificate/3xyYyRvT
+  link_text: View credential
+  logos:
+  - quera.png

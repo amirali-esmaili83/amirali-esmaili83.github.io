@@ -1,0 +1,22 @@
+- title: Task Manager API
+  category: Backend Development
+  selected: true
+  stack: [Python, Django REST Framework, PostgreSQL, Redis, Celery, Docker]
+  summary: A REST API for managing tasks with email-based accounts, JWT authentication, and access controls that keep each user's tasks private.
+  detail: Celery Beat schedules cleanup of completed tasks. Docker Compose runs the stack behind Nginx, and pytest checks API behavior with DRF’s APIClient.
+  source: https://github.com/amirali-esmaili83/task-manager-api
+- title: Personal Development Planner
+  category: Full-Stack Development
+  selected: true
+  stack: [Python, Django, MySQL]
+  summary: A goal and habit planner with a shared calendar for tasks and recurring habits, plus a history of progress over time.
+  detail: Includes a habit-management REST API, password recovery, daily quotes from the Advice Slip API, and tests for models, views, and endpoints.
+  source: https://github.com/amirali-esmaili83/Planner
+  demo: https://amiraliesmailii.pythonanywhere.com/
+- title: Online Bookstore
+  category: Full-Stack Development
+  stack: [Django, MySQL, JavaScript, Bootstrap 5]
+  summary: A searchable book catalog and storefront with stock tracking, a session-based shopping cart, checkout, and order history.
+  detail: Readers can preview sample files and filter by author, price, category, or availability. Includes tests for Django models and views.
+  source: https://github.com/amirali-esmaili83/bookstore/tree/main/shop
+  demo: https://amiraliesmaili.pythonanywhere.com/

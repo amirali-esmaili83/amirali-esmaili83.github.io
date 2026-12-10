@@ -1,0 +1,11 @@
+services:
+  jekyll:
+    image: amirpourmand/al-folio:latest
+    working_dir: /srv/jekyll
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - .:/srv/jekyll
+    environment:
+      JEKYLL_ENV: development
+    command: sh -ec "bundle check || bundle install; bundle exec jekyll serve --host 0.0.0.0 --port 8080 --force_polling --destination /tmp/site"

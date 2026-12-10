@@ -1,0 +1,70 @@
+.education-entry {
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.certificate-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 700px) {
+  .certificate-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 460px) {
+  .certificate-grid { grid-template-columns: 1fr; }
+}
+
+.social .contact-icons { font-size: 2.8rem; }
+.navbar .navbar-brand, .post h1, .post h2, .post h3 { font-weight: 700; }
+.selected-projects { clear: both; padding-top: .75rem; }
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.portfolio-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+  border: 1px solid var(--global-divider-color);
+  border-top: 3px solid var(--global-theme-color);
+  border-radius: .5rem;
+}
+.portfolio-card h3 { margin: .5rem 0; }
+.stack, .project-links { display: flex; flex-wrap: wrap; gap: .45rem; }
+.stack { list-style: none; padding: 0; margin-top: auto; }
+.stack li { border: 1px solid var(--global-divider-color); border-radius: .35rem; padding: .12rem .45rem; font-size: .85rem; }
+.project-links { gap: 1rem; }
+html[data-theme="dark"] .post a { color: #97ccff; }
+.post a.cv-download { display: inline-block; padding: .65rem 1rem; border-radius: .35rem; background: #1857a1; color: white; font-weight: 600; }
+
+.resume-viewer {
+  display: block;
+  width: 100%;
+  height: 75vh;
+  margin-top: 1rem;
+  border: 0;
+}
+
+body.sticky-bottom-footer { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+body > [role="main"] { flex: 1 0 auto; }
+body > footer.sticky-bottom { position: static; }
+body:has(.intro-actions) > [role="main"] { margin-top: 1.5rem !important; }
+.intro-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1rem; margin-bottom: 1rem; }
+.intro-actions .social { margin: 0; }
+.intro-actions .contact-icons { font-size: 1.55rem; line-height: 1.25; }
+.intro-actions .contact-icons a { display: inline-flex; padding: .25rem; }
+.portfolio-card h2 { font-size: 1.2rem; margin: .4rem 0 .75rem; }
+.education-entry { align-items: flex-start; }
+.education-entry p { margin: 0; }
+.university-logo { width: 10rem; max-width: 100%; padding: .5rem; border-radius: .25rem; background: #193552; }
+.issuer-logos { display: flex; gap: .5rem; margin-bottom: .5rem; }
+.issuer-logos img { width: 2.5rem; height: 2.5rem; object-fit: contain; background: white; border-radius: .3rem; padding: .2rem; }
+.credential-link { margin-top: auto; }
+.post a.cv-download:visited, html[data-theme="dark"] .post a.cv-download { color: white; }
+@media (max-width: 700px) {
+  .portfolio-grid { grid-template-columns: minmax(0, 1fr); }
+}
